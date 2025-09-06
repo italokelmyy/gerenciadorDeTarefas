@@ -35,6 +35,3 @@ build/
 .env
 keystore.p12
 
-### Spring ###
-application.properties
-application-*.properties
